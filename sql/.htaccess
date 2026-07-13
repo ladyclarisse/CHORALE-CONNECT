@@ -1,0 +1,2 @@
+# Empêche l'accès direct aux scripts SQL / seed (données sensibles)
+Require all denied

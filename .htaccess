@@ -1,0 +1,16 @@
+<IfModule mod_php.c>
+  php_value upload_max_filesize 64M
+  php_value post_max_size 64M
+  php_value max_file_uploads 50
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /chorale-connect/
+
+  # Si la ressource demandée n'est pas un fichier ou dossier réel
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  # Alors on réécrit vers le contrôleur frontal index.php
+  RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>

@@ -1,0 +1,2 @@
+# Empêche l'accès direct aux fichiers inclus (auth, fonctions internes)
+Require all denied

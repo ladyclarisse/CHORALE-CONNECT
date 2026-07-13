@@ -1,0 +1,26 @@
+# Dépendances Node.js
+node_modules/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Variables d'environnement
+.env
+
+# Cache
+.cache/
+
+# IDE
+.vscode/
+
+# Fichiers temporaires
+*.tmp
+*.bak
+
+# Uploads (facultatif si tu ne veux pas versionner les fichiers envoyés)
+uploads/*
+!uploads/.gitkeep

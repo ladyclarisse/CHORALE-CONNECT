@@ -1,0 +1,2 @@
+# Empêche l'accès direct au dossier de configuration (contient les identifiants DB)
+Require all denied
